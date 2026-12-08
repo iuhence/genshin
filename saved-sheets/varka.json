@@ -1,0 +1,324 @@
+{
+  "charId": "Varka",
+  "name": "Varka",
+  "element": "anemo",
+  "weaponType": "WEAPON_CLAYMORE",
+  "splash": "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Varka.png?vh=2024123000",
+  "skillIcon": "https://gi.yatta.moe/assets/UI/Skill_S_Varka_01.png?vh=2024123000",
+  "burstIcon": "https://gi.yatta.moe/assets/UI/Skill_E_Varka_01.png?vh=2024123000",
+  "normalIcon": "https://gi.yatta.moe/assets/UI/Skill_A_04.png?vh=2024123000",
+  "constIcon": "https://gi.yatta.moe/assets/UI/UI_Talent_S_Varka_01.png?vh=2024123000",
+  "region": "MONDSTADT",
+  "regionIcon": "https://raw.githubusercontent.com/iuhence/genshin/refs/heads/main/regionIcons/mondstadt.png",
+  "bgImage": "https://raw.githubusercontent.com/iuhence/genshin/refs/heads/main/backgrounds/mondstadt.png",
+  "namecardBg": "https://enka.network/ui/UI_NameCardPic_Varka_Alpha.png",
+  "skillOps": [
+    ">",
+    "x"
+  ],
+  "constLevel": "C1",
+  "constTitle": "\"Come, Friend, Let Us Dance Beneath the Moon's Soft Glow\"",
+  "constDesc": "C1 grants an extra ++Four Winds’ Ascension++ and doubles its DMG and ++Azure Devour’s DMG++ in ++Sturm und Drang++ mode.",
+  "notes": [
+    "Varka caps at 2500 ATK for 25% ++Anemo DMG++ Bonus and corresponding ++Elemental DMG++ Bonus.",
+    "In ++Sturm and Drang++ mode, his attacks deal 140% of their DMG with ++2 Anemo++ or 2 same ++PHEC++, or 220% if both are met.",
+    "In a Hexerei team, his special ++Elemental Skill++'s cooldown decreases whenever he performs ++Normal Attacks++ while in ++Sturm and Drang++ mode."
+  ],
+  "artifacts": [
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15044_4.png?vh=2024123000",
+      "name": "Carved from\nRising Winds",
+      "icon2": "",
+      "set1": "A Day Carved From Rising Winds",
+      "set2": ""
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15027_4.png?vh=2024123000",
+      "name": "Desert\nPavilion",
+      "icon2": "",
+      "set1": "Desert Pavilion Chronicle",
+      "set2": ""
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15019_4.png?vh=2024123000",
+      "name": "Shimenawa's\nReminiscence",
+      "icon2": "",
+      "set1": "Shimenawa's Reminiscence",
+      "set2": ""
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/reliquary/UI_RelicIcon_15024_4.png?vh=2024123000",
+      "name": "Echoes of\nan Offering",
+      "icon2": "",
+      "set1": "Echoes of an Offering",
+      "set2": ""
+    }
+  ],
+  "statRows": [
+    {
+      "slot": "sands",
+      "icon": "https://raw.githubusercontent.com/iuhence/genshin/refs/heads/main/sheet/Icon_Sands_of_Eon.png",
+      "label": "ATK%"
+    },
+    {
+      "slot": "goblet",
+      "icon": "https://raw.githubusercontent.com/iuhence/genshin/refs/heads/main/sheet/Icon_Goblet_of_Eonothem.png",
+      "label": "Pyro DMG / ATK%"
+    },
+    {
+      "slot": "circlet",
+      "icon": "https://raw.githubusercontent.com/iuhence/genshin/refs/heads/main/sheet/Icon_Circlet_of_Logos.png",
+      "label": "Crit Rate / DMG"
+    }
+  ],
+  "chips": [
+    {
+      "row": 0,
+      "icon": "https://raw.githubusercontent.com/iuhence/genshin/refs/heads/main/sheet/ATK.png",
+      "label": "2000+"
+    },
+    {
+      "row": 0,
+      "icon": "https://raw.githubusercontent.com/iuhence/genshin/refs/heads/main/sheet/CRIT%20Rate.png",
+      "label": "70%"
+    },
+    {
+      "row": 0,
+      "icon": "https://raw.githubusercontent.com/iuhence/genshin/refs/heads/main/sheet/CRIT%20DMG.png",
+      "label": "140-200%"
+    },
+    {
+      "row": 1,
+      "icon": "https://raw.githubusercontent.com/iuhence/genshin/refs/heads/main/sheet/Energy%20Recharge.png",
+      "label": "100-140%"
+    },
+    {
+      "row": 1,
+      "icon": "",
+      "label": ""
+    }
+  ],
+  "substats": [
+    "critrate",
+    "critdmg",
+    "atk",
+    "er",
+    ""
+  ],
+  "substatOps": [
+    "=",
+    ">",
+    ">",
+    ""
+  ],
+  "weapons": [
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_EnsisAquilonis.png?vh=2024123000",
+      "name": "Gest of the Mighty Wolf",
+      "rarity": 5,
+      "refine": "1"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_RadianceSword.png?vh=2024123000",
+      "name": "A Thousand Blazing Suns",
+      "rarity": 5,
+      "refine": "1"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Itadorimaru.png?vh=2024123000",
+      "name": "Redhorn Stonethresher",
+      "rarity": 5,
+      "refine": "1"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Deshret.png?vh=2024123000",
+      "name": "Beacon of the Reed Sea",
+      "rarity": 5,
+      "refine": "1"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Kione.png?vh=2024123000",
+      "name": "Serpent Spine",
+      "rarity": 4,
+      "refine": "5"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Wolfmound.png?vh=2024123000",
+      "name": "Wolf's Gravestone",
+      "rarity": 5,
+      "refine": "5"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Vorpal.png?vh=2024123000",
+      "name": "Tidal Shadow",
+      "rarity": 4,
+      "refine": "5"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Isikhulu.png?vh=2024123000",
+      "name": "Earth Shaker",
+      "rarity": 4,
+      "refine": "5"
+    }
+  ],
+  "synergies": [
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Durin.png?vh=2024123000",
+      "rarity": 5,
+      "badge": "",
+      "name": "Durin"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Bennett.png?vh=2024123000",
+      "rarity": 4,
+      "badge": "",
+      "name": "Bennett"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Faruzan.png?vh=2024123000",
+      "rarity": 4,
+      "badge": "",
+      "name": "Faruzan"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sucrose.png?vh=2024123000",
+      "rarity": 4,
+      "badge": "",
+      "name": "Sucrose"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mavuika.png?vh=2024123000",
+      "rarity": 5,
+      "badge": "",
+      "name": "Mavuika"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yelan.png?vh=2024123000",
+      "rarity": 5,
+      "badge": "",
+      "name": "Yelan"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shenhe.png?vh=2024123000",
+      "rarity": 5,
+      "badge": "",
+      "name": "Shenhe"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Escoffier.png?vh=2024123000",
+      "rarity": 5,
+      "badge": "",
+      "name": "Escoffier"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Fischl.png?vh=2024123000",
+      "rarity": 4,
+      "badge": "",
+      "name": "Fischl"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Iansan.png?vh=2024123000",
+      "rarity": 4,
+      "badge": "",
+      "name": "Iansan"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lanyan.png?vh=2024123000",
+      "rarity": 4,
+      "badge": "",
+      "name": "Lan Yan"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xingqiu.png?vh=2024123000",
+      "rarity": 4,
+      "badge": "",
+      "name": "Xingqiu"
+    }
+  ],
+  "ascension": [
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_202.png?vh=2024123000",
+      "qty": "2.09M"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104152.png?vh=2024123000",
+      "qty": "9"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112122.png?vh=2024123000",
+      "qty": "18"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100021.png?vh=2024123000",
+      "qty": "168"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104003.png?vh=2024123000",
+      "qty": "419"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104153.png?vh=2024123000",
+      "qty": "9"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112123.png?vh=2024123000",
+      "qty": "30"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113085.png?vh=2024123000",
+      "qty": "46"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104151.png?vh=2024123000",
+      "qty": "1"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png?vh=2024123000",
+      "qty": "6"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112124.png?vh=2024123000",
+      "qty": "36"
+    }
+  ],
+  "talents": [
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_202.png?vh=2024123000",
+      "qty": "4.96M"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112122.png?vh=2024123000",
+      "qty": "18"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104301.png?vh=2024123000",
+      "qty": "9"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113074.png?vh=2024123000",
+      "qty": "18"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112123.png?vh=2024123000",
+      "qty": "66"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104302.png?vh=2024123000",
+      "qty": "63"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104319.png?vh=2024123000",
+      "qty": "3"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112124.png?vh=2024123000",
+      "qty": "93"
+    },
+    {
+      "icon": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104303.png?vh=2024123000",
+      "qty": "114"
+    }
+  ],
+  "credit": "Mango · iuhence",
+  "discord": "discord.gg/FortOfFans"
+}
